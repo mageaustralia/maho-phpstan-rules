@@ -1,0 +1,27 @@
+{
+    "name": "mageaustralia/maho-phpstan-rules",
+    "description": "Shared PHPStan rules for MageAustralia Maho modules (DB portability, etc.)",
+    "type": "phpstan-extension",
+    "license": "OSL-3.0",
+    "keywords": ["phpstan", "maho", "magento", "static-analysis", "sqlite", "postgresql"],
+    "require": {
+        "php": ">=8.3",
+        "phpstan/phpstan": "^2.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan-strict-rules": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MageAustralia\\PhpStan\\": "src/"
+        }
+    },
+    "extra": {
+        "phpstan": {
+            "includes": [
+                "extension.neon"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}

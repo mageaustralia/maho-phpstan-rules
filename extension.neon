@@ -1,0 +1,5 @@
+services:
+    -
+        class: MageAustralia\PhpStan\Rules\DbPortabilityRule
+        tags:
+            - phpstan.rules.rule
